@@ -16,7 +16,7 @@ apiVersion: machineconfiguration.openshift.io/v1
 kind: MachineConfig
 metadata:
   labels:
-    machineconfiguration.openshift.io/role: master
+    machineconfiguration.openshift.io/role: master  # Note if you want this on worker nodes then change the role.
   name: set-core-user-password
 spec:
   config:
